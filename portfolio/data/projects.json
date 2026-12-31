@@ -1,0 +1,74 @@
+{
+  "site": {
+    "title": "Game Portfolio",
+    "description": "Unityで制作したゲーム作品を紹介します。作品の概要や制作の担当箇所などをご覧いただけます。",
+    "githubUrl": "https://github.com/nama536"
+  },
+  "projectTemplate": {
+    "id": "my-game",
+    "title": "作品タイトル",
+    "description": "作品の概要を入力してください。",
+    "period": "",
+    "team": "",
+    "technology": ["Unity", "C#"],
+    "role": "",
+    "image": "",
+    "video": "",
+    "playUrl": "",
+    "githubUrl": ""
+  },
+  "projects": [
+    {
+      "id": "maze",
+      "title": "Maze Game",
+      "description": "2Dの迷路ゲームです。",
+      "period": "1週間",
+      "team": "1人",
+      "technology": ["Unity", "C#"],
+      "role": "",
+      "image": "",
+      "video": "",
+      "playUrl": "#/play/maze",
+      "githubUrl": "https://github.com/nama536/PrimAlgorithmMaze"
+    },
+    {
+      "id": "backfire",
+      "title": "BACKFIRE",
+      "description": "1対1の対戦型2Dシューティングゲームです。",
+      "period": "6ヵ月",
+      "team": "10人",
+      "technology": ["Unity", "C#"],
+      "role": "プログラムリーダーを担当しました。",
+      "image": "",
+      "video": "./assets/videos/backfire.mp4",
+      "playUrl": "#/play/backfire",
+      "githubUrl": ""
+    },
+    {
+      "id": "majo",
+      "title": "魔女のせっかち商店",
+      "description": "場面ごとの状況を判断しながら利益を上げていく2D店舗経営ゲームです。",
+      "period": "2ヵ月",
+      "team": "10人",
+      "technology": ["Unity", "C#"],
+      "role": "メインゲームの進行処理を担当しました。",
+      "image": "",
+      "video": "./assets/videos/majo.mp4",
+      "playUrl": "#/play/majo",
+      "githubUrl": ""
+    },
+    {
+      "id": "mri",
+      "title": "MRIとひみつのにゃんこ",
+      "description": "企業と学校が共同で制作した教育ゲームです。",
+      "period": "8ヵ月",
+      "team": "8人",
+      "technology": ["Unity", "C#"],
+      "role": "2つのミニゲームの開発を担当しました。",
+      "image": "",
+      "video": "",
+      "playUrl": "https://medicalplay.or.jp/2026/04/17/%E3%80%90%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91%E5%B0%82%E9%96%80%E5%AD%A6%E6%A0%A1%E3%81%A8%E3%81%AE%E5%85%B1%E5%90%8C%E5%88%B6%E4%BD%9C%E3%81%AB%E3%82%88%E3%82%8B%E5%AD%90%E3%81%A9%E3%82%82/",
+      "githubUrl": ""
+    }
+  ]
+}
