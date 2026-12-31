@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "Game Portfolio",
-    "description": "Unityで制作したゲーム作品を紹介します。作品の概要や制作の担当箇所などをご覧いただけます。",
+    "description": "Unityで制作したゲーム作品を紹介します。",
     "githubUrl": "https://github.com/nama536"
   },
   "projectTemplate": {
