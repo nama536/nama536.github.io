@@ -29,7 +29,13 @@
       "image": "",
       "video": "",
       "playUrl": "#/play/maze",
-      "githubUrl": "https://github.com/nama536/PrimAlgorithmMaze"
+      "githubUrl": "https://github.com/nama536/PrimAlgorithmMaze",
+      "unity": {
+        "loaderUrl": "./webgl/maze/Build/PrimAlgorithmMaze.loader.js",
+        "dataUrl": "./webgl/maze/Build/PrimAlgorithmMaze.data",
+        "frameworkUrl": "./webgl/maze/Build/PrimAlgorithmMaze.framework.js",
+        "codeUrl": "./webgl/maze/Build/PrimAlgorithmMaze.wasm"
+      }
     },
     {
       "id": "backfire",
@@ -42,7 +48,13 @@
       "image": "",
       "video": "./assets/videos/backfire.mp4",
       "playUrl": "#/play/backfire",
-      "githubUrl": ""
+      "githubUrl": "",
+      "unity": {
+        "loaderUrl": "./webgl/backfire/Build/BACKFIRE.loader.js",
+        "dataUrl": "./webgl/backfire/Build/BACKFIRE.data",
+        "frameworkUrl": "./webgl/backfire/Build/BACKFIRE.framework.js",
+        "codeUrl": "./webgl/backfire/Build/BACKFIRE.wasm"
+      }
     },
     {
       "id": "majo",
@@ -55,7 +67,13 @@
       "image": "",
       "video": "./assets/videos/majo.mp4",
       "playUrl": "#/play/majo",
-      "githubUrl": ""
+      "githubUrl": "",
+      "unity": {
+        "loaderUrl": "./webgl/majo/Build/MajoNoSekkachiShouten.loader.js",
+        "dataUrl": "./webgl/majo/Build/MajoNoSekkachiShouten.data",
+        "frameworkUrl": "./webgl/majo/Build/MajoNoSekkachiShouten.framework.js",
+        "codeUrl": "./webgl/majo/Build/MajoNoSekkachiShouten.wasm"
+      }
     },
     {
       "id": "mri",
